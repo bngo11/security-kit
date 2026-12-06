@@ -8,7 +8,7 @@ inherit autotools toolchain-funcs python-r1 linux-info systemd usr-ldscript
 
 DESCRIPTION="Userspace utilities for storing and processing auditing records"
 HOMEPAGE="https://people.redhat.com/sgrubb/audit/"
-SRC_URI="https://github.com/linux-audit/audit-userspace/tarball/00659601cc23dc243bb0f451977636ff77fcf80f -> audit-userspace-4.2.1-0065960.tar.gz"
+SRC_URI="https://github.com/linux-audit/audit-userspace/tarball/6926b5ae987e6d2c8873b3e0fe55496db3eea98c -> audit-userspace-4.2.2-6926b5a.tar.gz"
 
 LICENSE="GPL-2+ LGPL-2.1+"
 SLOT="0"
