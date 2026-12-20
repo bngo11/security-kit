@@ -8,7 +8,7 @@ inherit pam python-r1 usr-ldscript ltprune
 
 DESCRIPTION="Library for password quality checking and generating random passwords"
 HOMEPAGE="https://github.com/libpwquality/libpwquality"
-SRC_URI="https://github.com/libpwquality/libpwquality/releases/download/libpwquality-1.4.5/libpwquality-1.4.5.tar.bz2 -> libpwquality-1.4.5.tar.bz2"
+SRC_URI="https://github.com/libpwquality/libpwquality/releases/download/libpwquality-1.5.0/libpwquality-1.5.0.tar.bz2 -> libpwquality-1.5.0.tar.bz2"
 
 LICENSE="|| ( BSD GPL-2 )"
 SLOT="0"

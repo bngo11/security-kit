@@ -6,7 +6,7 @@ inherit autotools
 
 DESCRIPTION="nwipe secure disk eraser"
 HOMEPAGE="https://github.com/martijnvanbrummelen/nwipe"
-SRC_URI="https://github.com/martijnvanbrummelen/nwipe/tarball/5a7da942e3f2205cf72b5ea4e6b8111e56cdda38 -> nwipe-0.43-5a7da94.tar.gz"
+SRC_URI="https://github.com/martijnvanbrummelen/nwipe/tarball/ae5e02f6f62a05c7ebbc7a4f5034abe02698b7ac -> nwipe-0.43.2-ae5e02f.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"
