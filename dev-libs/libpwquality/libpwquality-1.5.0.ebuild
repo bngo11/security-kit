@@ -19,6 +19,8 @@ REQUIRED_USE="python? ( ${PYTHON_REQUIRED_USE} )"
 BDEPEND="
 	>=sys-devel/gettext-0.18.2
 	virtual/pkgconfig
+	dev-python/build
+	dev-python/pyproject-hooks
 "
 RDEPEND="
 	>=sys-libs/cracklib-2.8:=[static-libs(+)?]
