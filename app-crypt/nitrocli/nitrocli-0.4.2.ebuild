@@ -7,7 +7,7 @@ inherit bash-completion-r1 cargo
 DESCRIPTION="A command line tool for interacting with Nitrokey devices."
 HOMEPAGE="https://github.com/d-e-s-o/nitrocli"
 SRC_URI="https://github.com/d-e-s-o/nitrocli/tarball/c577f9752830090566919f20ee41c37dc5220412 -> nitrocli-0.4.2-c577f97.tar.gz
-https://direct.funtoo.org/20/bd/65/20bd6510574c5a0346b97c7f4839de4bdefe349a9988acaa903c5ac2776b64cd84350d1975879c5b85716efe5c612d7372e59cc442bd42aba655ce70b07d78ad -> nitrocli-0.4.2-funtoo-crates-bundle-3c8c66f26ecd68127b4590c7ae007e479d318022cfd67ce4d7e89904d31065574910eafb5e241ca99d340825b6a0fde21c3dd54f91eb61dc8ad9873393f089be.tar.gz"
+https://direct.funtoo.org/de/76/6a/de766a7ee532c0bef723e7679dcd1aa4248277f7a8e8316a6a549781df278d20e4763a5ce618fd3ffff7e5293061e9e2f8fdad84dca236c30709e881add2b17b -> nitrocli-0.4.2-funtoo-crates-bundle-3cc3ad4f75f27a4a9ecbb351682ae63848924e57b92d33af828275b2cd59dad825eb282ca919979c2a3134abafdeae65e55d04855f4034d41df35b3134d3b952.tar.gz"
 
 LICENSE="Apache-2.0 BSD-2 CC0-1.0 GPL-3+ LGPL-3 MIT"
 SLOT="0"
