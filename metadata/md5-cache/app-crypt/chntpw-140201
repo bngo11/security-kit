@@ -9,5 +9,5 @@ LICENSE=GPL-2 LGPL-2.1
 RDEPEND=dev-libs/openssl:0=
 SLOT=0
 SRC_URI=https://pogostick.net/~pnh/ntpasswd/chntpw-source-140201.zip
-_eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
+_eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
 _md5_=a486cc321509b3f48bc2c24b1515fd2d
