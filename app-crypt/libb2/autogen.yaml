@@ -1,0 +1,9 @@
+libb2_rule:
+  generator: github-1
+  packages:
+    - libb2:
+        github:
+          user: BLAKE2
+          repo: libb2
+          query: releases
+          tarball: libb2-{version}.tar.gz
