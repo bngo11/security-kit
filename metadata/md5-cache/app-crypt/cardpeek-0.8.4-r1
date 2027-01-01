@@ -1,0 +1,14 @@
+BDEPEND=virtual/pkgconfig >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure postinst postrm preinst prepare
+DEPEND=sys-apps/pcsc-lite dev-lua/lua:5.2 x11-libs/gtk+:3 net-misc/curl !libressl? ( dev-libs/openssl:0= ) libressl? ( dev-libs/libressl:0= ) dev-util/desktop-file-utils x11-misc/shared-mime-info
+DESCRIPTION=Tool to read the contents of smartcards
+EAPI=7
+HOMEPAGE=http://pannetrat.com/Cardpeek
+IUSE=libressl
+KEYWORDS=*
+LICENSE=GPL-3
+RDEPEND=sys-apps/pcsc-lite dev-lua/lua:5.2 x11-libs/gtk+:3 net-misc/curl !libressl? ( dev-libs/openssl:0= ) libressl? ( dev-libs/libressl:0= )
+SLOT=0
+SRC_URI=http://downloads.pannetrat.com/install/cardpeek-0.8.4.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg	ebab6c5495b71dbdc738843dbc97b71e	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=461b516768a89e51297f118c37c019b3

@@ -1,0 +1,15 @@
+BDEPEND=dev-lang/swig >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4 virtual/pkgconfig
+DEFINED_PHASES=configure install postinst prepare setup
+DEPEND=gssapi? ( virtual/krb5 ) ldap? ( net-nds/openldap ) python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] sys-libs/libcap-ng >=sys-kernel/linux-headers-2.6.34 test? ( dev-libs/check )
+DESCRIPTION=Userspace utilities for storing and processing auditing records
+EAPI=7
+HOMEPAGE=https://people.redhat.com/sgrubb/audit/
+IUSE=gssapi ldap static-libs test systemd python_targets_python3_14 python_targets_python3_12 kernel_linux +split-usr
+KEYWORDS=*
+LICENSE=GPL-2+ LGPL-2.1+
+RDEPEND=gssapi? ( virtual/krb5 ) ldap? ( net-nds/openldap ) python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] sys-libs/libcap-ng
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/linux-audit/audit-userspace/tarball/6926b5ae987e6d2c8873b3e0fe55496db3eea98c -> audit-userspace-4.2.2-6926b5a.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	libtool	f143db5a74ccd9ca28c1234deffede96	linux-info	c90a203b1c14cfa77bd3e37a0e96c955	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	systemd	71fd8d2065d102753fb9e4d20eaf3e9f	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	usr-ldscript	f3ef271d469f94c54d8bef9cb502c334
+_md5_=23ed4c8ed7019fd2c58ff3595d2bb9a3
